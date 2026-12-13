@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#4 Deep Rock Galactic</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<header class="topbar">
+    <div class="logo">Lassi Oy</div>
+
+    <!--Navigaatio nappi oikealla ylhäällä-->
+    <button id="menu-btn">☰</button>
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="top1.html">Valheim</a>
+        <a href="top2.html">Terraria</a>
+        <a href="top3.html">Project Zomboid</a>
+        <a href="top4.html">Deep Rock Galactic</a>
+        <a href="top5.html">Binding of Isaac</a>
+    </nav>
+</header>
+
+<body>
+    <h2>#4 Deep Rock Galactic</h2>
+    <img src="deeprockgalactic.png" alt="DeepRockGalactic" class="article-image5">
+     <p class="small-text2"> Image generated with AI.</p>
+    <div class="Deeprocktext">
+    <p>
+        Deep Rock Galactic is a unique cooperative shooter that combines intense action, exploration, and teamwork.
+        Players take on the role of space dwarves working for a mining company, exploring dangerous alien caves filled
+        with valuable minerals and hostile creatures.
+    </p>
+
+    <p>
+        What makes the game so enjoyable is how well it encourages teamwork. Each of the four playable classes has
+        different abilities and roles in the team, making cooperation important for surviving difficult missions. The randomly generated caves and wide range of weapon customization keep the game feeling fresh and fun.
+    </p>
+
+    <p>
+        With its satisfying gameplay, great atmosphere, and endless replayability, Deep Rock Galactic is an easy
+        recommendation for anyone who enjoys cooperative horde shooter games.
+    </p>
+    </div>
+    <div class="game-nav">
+        <a href="top3.html">← Previous Game</a>
+        <a href="top5.html">Next Game →</a>
+    </div>
+
+    <!--Sivun yläosassa oleva navigaatio napin funktio-->
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuBtn.addEventListener("click", () => {
+            if (navMenu.style.display === "block") {
+                navMenu.style.display = "none";
+            } else {
+                navMenu.style.display = "block";
+            }
+        });
+    </script>
+</body>
+
+</html>

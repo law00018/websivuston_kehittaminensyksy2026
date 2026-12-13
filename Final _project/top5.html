@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#5 Binding of Isaac</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<header class="topbar">
+    <div class="logo">Lassi Oy</div>
+
+    <!--Navigaatio nappi oikealla ylhäällä-->
+    <button id="menu-btn">☰</button>
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="top1.html">Valheim</a>
+        <a href="top2.html">Terraria</a>
+        <a href="top3.html">Project Zomboid</a>
+        <a href="top4.html">Deep Rock Galactic</a>
+        <a href="top5.html">Binding of Isaac</a>
+    </nav>
+</header>
+
+<body>
+    <h2>#5 Binding of Isaac</h2>
+    <img src="bindingofisaac.png" alt="BindingofIsaac" class="article-image6">
+    <div class="bindingofisaactext">
+<p>
+The Binding of Isaac is one of those games that might seem strange at first, but once you get into it, it's incredibly hard to put down. The game combines fast-paced combat with randomly generated levels, enemies, and items, making almost every run feel different from the last.
+</p>
+
+<p>
+One of the game's biggest strengths is its endless replayability. With hundreds of items and countless combinations, no two runs are exactly alike. The DLCs have also added massive amounts of content over the years, including new characters, bosses, and challenges that keep the experience fresh even after hundreds of hours.
+</p>
+
+<p>
+What really makes The Binding of Isaac special is its incredible depth. There is a huge amount of knowledge to learn, from understanding item combinations to discovering hidden mechanics and secrets. Even experienced players can continue learning new things after hundreds of hours. This combination of variety, challenge, and depth makes The Binding of Isaac one of the most rewarding indie games I've played.
+</p>
+    </div>
+
+    <div class="game-nav">
+        <a href="top4.html">← Previous Game</a>
+        <a href="index.html">Back to Top 5 →</a>
+    </div>
+
+    <!--Sivun yläosassa oleva navigaatio napin funktio-->
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuBtn.addEventListener("click", () => {
+            if (navMenu.style.display === "block") {
+                navMenu.style.display = "none";
+            } else {
+                navMenu.style.display = "block";
+            }
+        });
+    </script>
+</body>
+
+</html>

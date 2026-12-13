@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#1 Valheim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<header class="topbar">
+    <div class="logo">Lassi Oy</div>
+
+    <!--Navigaatio nappi oikealla ylhäällä-->
+    <button id="menu-btn">☰</button>
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="top1.html">Valheim</a>
+        <a href="top2.html">Terraria</a>
+        <a href="top3.html">Project Zomboid</a>
+        <a href="top4.html">Deep Rock Galactic</a>
+        <a href="top5.html">Binding of Isaac</a>
+    </nav>
+</header>
+
+<body>
+    <h2>#1 Valheim</h2>
+
+    <!--Valheim teksti ja kuva-->
+    <img src="valheim.png" alt="Valheim" class="article-image2">
+    <div class="Valheimtext">
+        <p>Valheim is my favorite indie game because it offers a great balance of exploration, building, and survival.
+            The game drops players into a Viking-inspired world where they must gather resources, construct bases, and
+            defeat powerful bosses. </p>
+        <p>Every world is unique, which makes exploration exciting and rewarding. I especially enjoy building
+            settlements and sailing to new islands with friends, as each adventure can lead to unexpected discoveries.
+        </p>
+        <p>Even though the graphics are relatively simple, the atmosphere is amazing and helps create a memorable
+            experience. Valheim shows that a game does not need a huge budget to become something truly special.</p>
+    </div>
+
+    <!--Sivun yläosassa oleva navigaatio napin funktio-->
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navMenu = document.getElementById("nav-menu");
+
+        menuBtn.addEventListener("click", () => {
+            if (navMenu.style.display === "block") {
+                navMenu.style.display = "none";
+            } else {
+                navMenu.style.display = "block";
+            }
+        });
+    </script>
+
+    <!--navigaatio nappi oikealla ylhäällä-->
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="top1.html">Valheim</a>
+        <a href="top2.html">Terraria</a>
+        <a href="top3.html">Project Zomboid</a>
+        <a href="top4.html">Deep Rock Galactic</a>
+        <a href="top5.html">Binding of Isaac</a>
+    </nav>
+    <div class="game-nav">
+        <a href="index.html">← Home</a>
+        <a href="top2.html">Next Game →</a>
+    </div>
+
+</body>
+
+</html>

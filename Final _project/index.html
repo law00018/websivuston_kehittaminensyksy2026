@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Top 5 Indie Games</title>
+</head>
+<header class="topbar">
+    <div class="logo">Lassi Oy</div>
+
+<!--Navigaatio nappi oikealla ylhäällä-->
+    <button id="menu-btn">☰</button>
+    <nav id="nav-menu">
+        <a href="top1.html">Valheim</a>
+        <a href="top2.html">Terraria</a>
+        <a href="top3.html">Project Zomboid</a>
+        <a href="top4.html">Deep Rock Galactic</a>
+        <a href="top5.html">Binding of Isaac</a>
+    </nav>
+</header>
+<body>
+    <h1>Top 5 Must Play Indie Games</h1>
+    </div>
+
+    <!-- Profiili kortti vasemmalla ja sivun layout class -->
+<div class="article-layout">
+    <aside class="author-card">
+        <img src="pfp.png" alt="author">
+        <h3> Lassi Wallenius</h3>
+        <p>Interested in gaming and technology.</p>
+        <a href="#">Follow</a>
+    </aside>
+<main class="article-content">
+
+<!-- Seuraa nappi, nimi ja julkaisupäivämäärä.-->
+<div class="author-info">
+    <img src="pfp.png"alt="author">
+    <span class="name">Lassi Wallenius</span>
+    <button>Follow</button>
+    <span>10 min read</span>
+    <span>•</span>
+    <span>Dec 13, 2026</span>
+</div>
+
+<!--Alkusivun esittelyteksti.-->
+<img src="indie games.png" alt="Indie Games" class="article-image">
+<p class="small-text">
+    Image generated with AI.
+</p>
+<div class="introtext">     
+            <p>I think most gamers would agree with me when I say that finding a good game isn't always easy.</p>
+            <p>Every year, huge AAA games dominate the headlines, advertisements, and gaming discussions. While many of these games are great, they often overshadow smaller indie titles that can be just as enjoyable, if not more so.</p>
+            <p>So I decided to put together a list of some indie games that I believe deserve more attention. This way, you don't have to spend hours scrolling through Steam, watching reviews, or searching through endless recommendation lists.</p>
+            <p>There are few better ways to spend a rainy afternoon than grabbing a cup of coffee, sitting down at your computer, and discovering a game that surprises you with its creativity and charm.</p>
+            <p>The indie gaming scene is filled with unique ideas, memorable stories, and innovative gameplay that larger studios often don't take the risk to create. </p>
+            <p>Whether you're looking for a survival adventure, a hooking gameplay loop, or simply something different from the latest blockbuster release, this list highlights five indie games that I think every gamer should consider trying.</p>
+        </div>
+
+<!--Sivun yläosassa oleva navigaatio napin funktio-->
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const navMenu = document.getElementById("nav-menu");
+
+menuBtn.addEventListener("click", () => {
+    if (navMenu.style.display === "block") {
+        navMenu.style.display = "none";
+    } else {
+        navMenu.style.display = "block";
+    }
+});
+</script>
+<!--First game nappi joka menee seuraavalle sivulle-->
+<div class="game-nav home-page-nav">
+    <a href="top1.html">First Game of The List →</a>
+</div>
+</main>
+
+</div>
+
+</body>
+</html>
